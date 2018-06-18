@@ -16,4 +16,4 @@
 * Structure Void
 
 ## Addons
-* None yet!
+* [Craftable Creative by totallynotmark](https://github.com/totallynotmark/More-Tools/wiki/Addon:-Craftable-Creative-by-totallynotmark)
