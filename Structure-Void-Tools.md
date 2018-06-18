@@ -1,2 +1,0 @@
-# Basic Information
-* Teir -- Insane
