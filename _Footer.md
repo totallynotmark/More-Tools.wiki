@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## General
-* About Crafting Tiers
+* [About Crafting Tiers](https://github.com/totallynotmark/More-Tools/wiki/About-Crafting-Tiers)
 
 ## Low-End Tools
 * n/a
