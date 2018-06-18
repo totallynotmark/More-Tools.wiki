@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## General
-* n/a
+* About Crafting Tiers
 
 ## Low-End Tools
 * n/a
@@ -10,10 +10,10 @@
 * n/a
 
 ## High-End Tools
-* n/a
+* Dragon's Breath
 
 ## Insane End Tools
-* n/a
+* Structure Void
 
 ## Addons
 * None yet!
