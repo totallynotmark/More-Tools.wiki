@@ -15,5 +15,7 @@
 ## Insane End Tools
 * Structure Void
 
+## Coding and Stuff
+* [Builds](https://github.com/totallynotmark/More-Tools/wiki/Builds)
 ## Addons
 * [Craftable Creative by totallynotmark](https://github.com/totallynotmark/More-Tools/wiki/Addon:-Craftable-Creative-by-totallynotmark)
